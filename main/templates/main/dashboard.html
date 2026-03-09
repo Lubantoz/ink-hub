@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ink-Hub Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .dashboard { max-width: 800px; margin: auto; }
+        .header { background: #f4f4f4; padding: 20px; border-radius: 5px; }
+        .content { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <div class="header">
+            <h1>Welcome to Ink-Hub, {{ user.username }}!</h1>
+            <p>This is your personal dashboard.</p>
+            <a href="{% url 'logout' %}">Logout</a>
+        </div>
+        <div class="content">
+            <h2>Dashboard Features</h2>
+            <ul>
+                <li>Manage your profile</li>
+                <li>View your inks</li>
+                <li>Access hub resources</li>
+            </ul>
+            <!-- Add more dashboard content here -->
+        </div>
+    </div>
+</body>
+</html>
